@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Cipher Guard Solutions</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <nav aria-label="Primary navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Product.html" aria-current="page">Products</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="section-box">
+        <h1>Products and Services</h1>
+        <p>Our cyber security services focus on identifying risk, reducing exposure, and improving long term digital safety across accounts, devices, and platforms.</p>
+        <ul>
+            <li><a href="#password-audit">Password Strength and Exposure Audit</a></li>
+            <li><a href="#email-breach">Email Breach and Exposure Report</a></li>
+            <li><a href="#social-media-review">Social Media Privacy and Exposure Review</a></li>
+            <li><a href="#device-security">Device Security Optimization Checklist</a></li>
+            <li><a href="#full-audit">Comprehensive Digital Security Audit</a></li>
+        </ul>
+    </section>
+
+    <section class="section-box" id="password-audit">
+        <h2>Password Strength and Exposure Audit</h2>
+        <img src="Images/Product1.png" alt="Password security assessment">
+        <p>This service identifies weak password behaviour that increases the risk of account compromise. We assess password reuse, strength, and storage practices across your digital accounts.</p>
+        <p>You receive a clear risk score and guided instructions for creating strong passwords and configuring a password manager correctly.</p>
+        <p><strong>Price: £300 per session</strong></p>
+    </section>
+
+    <section class="section-box" id="email-breach">
+        <h2>Email Breach and Exposure Report</h2>
+        <img src="Images/Product2.png" alt="Email breach analysis">
+        <p>This service checks whether your email accounts appear in known data breaches. You receive a clear report showing when exposure occurred and the potential impact.</p>
+        <p>We provide step by step remediation guidance, prioritising high risk accounts and strengthening recovery and authentication settings.</p>
+        <p><strong>Price: £275 per session</strong></p>
+    </section>
+
+    <section class="section-box" id="social-media-review">
+        <h2>Social Media Privacy and Exposure Review</h2>
+        <img src="Images/Product3.png" alt="Social media privacy review">
+        <p>This service evaluates privacy and exposure across major social media platforms. We identify risks caused by default settings, tagged content, and historical posts.</p>
+        <p>You receive platform specific instructions to reduce public visibility while maintaining normal usage and engagement.</p>
+        <p><strong>Price: £450 per session</strong></p>
+    </section>
+
+    <section class="section-box" id="device-security">
+        <h2>Device Security Optimization Checklist</h2>
+        <img src="Images/Product4.png" alt="Device security configuration">
+        <p>We assess laptops and mobile devices for system level security gaps. This includes updates, permissions, authentication, backups, and recovery options.</p>
+        <p>Guidance is practical and designed to improve protection without reducing performance or usability.</p>
+        <p><strong>Price: £250 per session</strong></p>
+    </section>
+
+    <section class="section-box" id="full-audit">
+        <h2>Comprehensive Digital Security Audit</h2>
+        <img src="Images/Product5.png" alt="Comprehensive security audit">
+        <p>This service combines all assessments into a single, cohesive security review. You receive a consolidated risk analysis and prioritised action roadmap.</p>
+        <p>The result is a personalised security plan tailored to your technology, behaviour, and exposure level.</p>
+        <p><strong>Price: £450 per session</strong></p>
+    </section>
+
+    <section class="section-box faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <div class="faq-question">How long does each session take?</div>
+            <div class="faq-answer">Each session typically takes between 60–120 minutes, depending on the service and your current security setup.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Do you provide follow-up support?</div>
+            <div class="faq-answer">Yes, optional follow-up checks are available to verify that all changes were correctly implemented and security is maintained.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Can multiple users in a small team be assessed together?</div>
+            <div class="faq-answer">Yes, we provide team-based assessments and customized guidance to ensure consistent security standards across all users and devices.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Are your services suitable for beginners?</div>
+            <div class="faq-answer">Absolutely. All instructions are practical, non-technical, and tailored to your current level of experience.</div>
+        </div>
+    </section>
+</main>
+
+<script>
+document.querySelectorAll('.faq-question').forEach(item => {
+    item.addEventListener('click', () => {
+        const parent = item.parentElement;
+        parent.classList.toggle('active');
+    });
+});
+</script>
+
+<footer>
+    <p>© 2026 Cipher Guard Solutions. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

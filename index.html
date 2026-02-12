@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Cipher Guard Solutions</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="Product.html">Products</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-box hero" id="hero">
+            <h1>Cipher Guard Solutions</h1>
+            <p class="hero-intro">
+                Practical cyber security for individuals and small teams.
+                We identify digital risks, close security gaps, and give you clear steps to stay protected.
+            </p>
+            <a class="primary-cta" href="Contact.html">Get a free risk overview</a>
+            <img src="Images/Picture1.jpg" alt="Cyber security protection overview">
+        </section>
+
+        <section class="section-box" id="digital-risk-assessment">
+            <h2>Digital Risk Assessment</h2>
+            <p>Most users operate online without a clear understanding of their exposure. Weak passwords, outdated
+                devices, and public information quietly increase risk.</p>
+            <p>Our assessment identifies these weaknesses before damage occurs. We review accounts, devices, and public
+                profiles. You receive a clear explanation of how each issue can be exploited.</p>
+            <ul>
+                <li>Account and password exposure</li>
+                <li>Email and recovery risks</li>
+                <li>Device configuration issues</li>
+                <li>Public profile visibility</li>
+            </ul>
+        </section>
+
+        <section class="section-box" id="customized-security-services">
+            <h2>Customized Security Services</h2>
+            <p>Generic advice fails because real behavior varies. We tailor security controls to how you actually use
+                technology.</p>
+            <p>Recommendations align with your platforms, devices, and daily habits. Changes are realistic and
+                sustainable.</p>
+            <ul>
+                <li>Platform specific privacy adjustments</li>
+                <li>Email breach response guidance</li>
+                <li>Device level security controls</li>
+            </ul>
+        </section>
+
+        <section class="section-box" id="actionable-security-intelligence">
+            <h2>Actionable Security Intelligence</h2>
+            <p>Traditional reports overwhelm users. We convert findings into clear instructions you can act on
+                immediately.</p>
+            <p>Each issue includes priority, impact, and a direct fix. You always know what to do next.</p>
+            <ul>
+                <li>Step-by-step guidance for each risk</li>
+                <li>Clear prioritisation of issues</li>
+                <li>Immediate actionable steps</li>
+            </ul>
+        </section>
+
+        <section class="section-box" id="expert-guided-implementation">
+            <h2>Expert Guided Implementation</h2>
+            <p>Knowing what to fix is not enough. Incorrect changes can introduce new risks.</p>
+            <p>We guide you step by step. Support includes verification and long term maintenance guidance.</p>
+            <ul>
+                <li>Personalised guidance from experts</li>
+                <li>Verification of applied changes</li>
+                <li>Maintenance and follow-up support</li>
+            </ul>
+        </section>
+
+        <section class="section-box faq" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <div class="faq-question">How long does each session take?</div>
+                <div class="faq-answer">Each session typically takes between 60–120 minutes, depending on the service
+                    and your current security setup.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you provide follow-up support?</div>
+                <div class="faq-answer">Yes, optional follow-up checks are available to verify that all changes were
+                    correctly implemented and security is maintained.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can multiple users in a small team be assessed together?</div>
+                <div class="faq-answer">Yes, we provide team-based assessments and customized guidance to ensure
+                    consistent security standards across all users and devices.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Are your services suitable for beginners?</div>
+                <div class="faq-answer">Absolutely. All instructions are practical, non-technical, and tailored to your
+                    current level of experience.</div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="side-pager" aria-label="Side navigation">
+        <a href="#hero" class="pager-dot active" data-section="hero" title="Home"></a>
+        <a href="#digital-risk-assessment" class="pager-dot" data-section="digital-risk-assessment"
+            title="Digital Risk Assessment"></a>
+        <a href="#customized-security-services" class="pager-dot" data-section="customized-security-services"
+            title="Customized Security Services"></a>
+        <a href="#actionable-security-intelligence" class="pager-dot" data-section="actionable-security-intelligence"
+            title="Actionable Security Intelligence"></a>
+        <a href="#expert-guided-implementation" class="pager-dot" data-section="expert-guided-implementation"
+            title="Expert Guided Implementation"></a>
+        <a href="#faq" class="pager-dot" data-section="faq" title="FAQ"></a>
+    </nav>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+
+        // Side Pager Intersection Observer
+        const sections = document.querySelectorAll('section[id]');
+        const pagerDots = document.querySelectorAll('.pager-dot');
+
+        const observerOptions = {
+            root: null, // use the viewport
+            rootMargin: '0px',
+            threshold: 0.5 // trigger when 50% of the section is visible
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+
+                    // Update active dot
+                    pagerDots.forEach(dot => {
+                        dot.classList.remove('active');
+                        if (dot.getAttribute('data-section') === id) {
+                            dot.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+
+    <footer>
+        <p>© 2026 Cipher Guard Solutions. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
